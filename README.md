@@ -31,7 +31,7 @@ This project visualizes key statistics and performance metrics from the Indian P
 ## 📊 Dashboard Snapshots
 Below are key visuals from the dashboard:
 
-![Dashboard](Dashboard.jpg)
+![Dashboard](Dashboard.png)
 
 ---
 
